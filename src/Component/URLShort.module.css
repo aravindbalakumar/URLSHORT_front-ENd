@@ -1,0 +1,55 @@
+.formContainer {
+display: flex; justify-content: center; align-items: center; flex-direction: column; gap: 20px;
+}
+.formElement{
+    width: 100%;
+    padding: 20px;
+}
+.formSingleElement{
+    width: 100%;
+    padding: 20px;
+    display:flex;
+    flex-direction: row  ;
+    flex-wrap: wrap;    
+    align-items: flex-end;
+    justify-content: center;
+}
+.popup{
+    width: 100dvw;
+    height: 100dvh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    position:fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    justify-content: center;
+    align-items: center;
+}
+.popup_Form
+{
+width: fit-content;
+background-color: white;
+display: flex;
+padding-bottom: 20px; 
+flex-direction: column;
+gap: 20px;
+justify-content: space-around;
+align-items: center ;
+border-radius: 10px;
+}
+.popup_Form_Title{
+    font-size: 20px;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+}
+.popup_Form_Label_Entry{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
